@@ -1,0 +1,15 @@
+streamlit
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+xgboost
+plotly
+pymongo
+python-dotenv
+prophet
+transformers
+torch
+jupyter
+nltk
